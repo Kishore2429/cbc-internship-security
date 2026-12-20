@@ -1,10 +1,10 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: Created a Linux permissions practice script using Bash. 
 
-What it printed: ...
+What it printed: Displayed file permissions, file sizes, and the logged-in username.
 
-What I learned: ...
+What I learned: Learned about Linux file permissions, chmod 600, chmod 644, and how to check file details using ls -l.
 
 ![output](output_day1.png)
 

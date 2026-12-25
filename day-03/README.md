@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: I built a Python script (headers.py) to check HTTP security headers in a practice web application.
 
-What it printed: ...
+What it printed: The script checked the HTTP response status and listed the security headers, showing which headers were present and which were missing.
 
-What I learned: ...
+What I learned: I learned how HTTP security headers protect websites against common web security risks and how Python can check these headers automatically.
 
 ![output](output_day3.png)
 

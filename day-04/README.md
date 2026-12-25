@@ -1,10 +1,16 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: I learned about secure password storage and password verification techniques.
 
-What it printed: ...
+What it printed: I learned how password hashing, random salts, and constant-time comparison help protect passwords.
 
-What I learned: ...
+What I learned: Never store plain-text passwords.
+
+Use hashing with a random salt.
+
+Use slow hashing algorithms like PBKDF2 and bcrypt.
+
+Use constant-time comparison to verify passwords securely.
 
 ![output](output_day4.png)
 

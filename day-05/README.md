@@ -1,10 +1,11 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built:  A file integrity checker using Python.
 
-What it printed: ...
 
-What I learned: ...
+What it printed:  It displayed file hashes and detected file changes.
+
+What I learned:  I learned how file hashing works and how to identify file modifications.
 
 ![output](output_day5.png)
 

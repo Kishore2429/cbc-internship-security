@@ -1,10 +1,10 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: Describe the security lab or practical exercise you created.
 
-What it printed: ...
+What it printed: Mention the output you received when running the lab.
 
-What I learned: ...
+What I learned: Explain the cybersecurity concepts you understood.
 
 ![output](output_day6.png)
 
